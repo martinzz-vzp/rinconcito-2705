@@ -1,0 +1,3 @@
+Fotos reales de Emiliano y Sophi: foto1.jpg ... foto8.jpg
+Para cambiar una, reemplazala con otra del mismo nombre (de preferencia hasta 1280 px de lado largo).
+Si una foto no existe, la pagina muestra un marco decorativo.

@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f1e9fb">
+  <title>Para Sophi ❤️ · 3 meses</title>
+
+  <!-- Tipografías (Google Fonts). Sin internet, usa fuentes del sistema y se ve bien igual. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Great+Vibes&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="rediseno.css">
+</head>
+<body data-vista="inicio">
+
+  <!-- Dibujos reutilizables (flor, destello, corazón). No se ven; se usan con <use href="#..."> -->
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <defs>
+      <symbol id="flor" viewBox="0 0 100 100">
+        <g fill="currentColor" fill-opacity=".9">
+          <circle cx="50" cy="23" r="19"/><circle cx="77" cy="43" r="19"/>
+          <circle cx="67" cy="75" r="19"/><circle cx="33" cy="75" r="19"/><circle cx="23" cy="43" r="19"/>
+        </g>
+        <circle cx="50" cy="52" r="13" fill="#fff4d6"/>
+        <circle cx="50" cy="52" r="5" fill="#f0c978" fill-opacity=".8"/>
+      </symbol>
+      <symbol id="destello" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 0c.8 6.5 5.5 11.2 12 12-6.5.8-11.2 5.5-12 12-.8-6.5-5.5-11.2-12-12C6.5 11.2 11.2 6.5 12 0z"/>
+      </symbol>
+      <symbol id="corazon" viewBox="0 0 24 24">
+        <path fill="currentColor" d="M12 21s-7.5-4.6-10-9.2C.3 8.6 2 4.5 6 4.5c2.3 0 4 1.4 6 3.8 2-2.4 3.7-3.8 6-3.8 4 0 5.7 4.1 4 7.3C19.5 16.4 12 21 12 21z"/>
+      </symbol>
+      <symbol id="ramita" viewBox="0 0 60 120">
+        <path d="M30 118C28 80 32 40 30 4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+        <g fill="currentColor" fill-opacity=".75">
+          <ellipse cx="18" cy="84" rx="12" ry="5.5" transform="rotate(-35 18 84)"/>
+          <ellipse cx="42" cy="66" rx="12" ry="5.5" transform="rotate(35 42 66)"/>
+          <ellipse cx="18" cy="46" rx="12" ry="5.5" transform="rotate(-35 18 46)"/>
+          <ellipse cx="42" cy="28" rx="12" ry="5.5" transform="rotate(35 42 28)"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <!-- Fondo suave que cambia de tono en cada pantalla -->
+  <div class="fondo" aria-hidden="true">
+    <span class="fondo__mancha fondo__mancha--a"></span>
+    <span class="fondo__mancha fondo__mancha--b"></span>
+  </div>
+
+  <!-- Corazones flotando (los genera script.js) -->
+  <div class="corazones" id="corazones" aria-hidden="true"></div>
+
+  <!-- Barra superior con botón para volver al inicio (aparece después de abrir el regalo) -->
+  <header class="barra" id="barra">
+    <a class="barra__volver" href="#inicio" aria-label="Volver al inicio">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span>Inicio</span>
+    </a>
+    <p class="barra__titulo" id="barraTitulo">Nuestra historia</p>
+    <svg class="barra__flor" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>
+  </header>
+
+  <!-- ============================================================
+       PANTALLAS. Cada <section class="vista"> es una pantalla.
+       Se navega con la barra de abajo (o con enlaces #nombre).
+       ============================================================ -->
+  <main class="escenario" id="escenario">
+
+    <!-- ============ 1. PORTADA ============
+         ✏️ Textos de la pantalla inicial. -->
+    <section class="vista vista--inicio" id="v-inicio" data-titulo="Inicio">
+      <div class="inicio">
+        <svg class="deco deco--flor1" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>
+        <svg class="deco deco--flor2" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>
+        <svg class="deco deco--flor3" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>
+        <svg class="deco deco--ramaL" viewBox="0 0 60 120" aria-hidden="true"><use href="#ramita"/></svg>
+        <svg class="deco deco--ramaR" viewBox="0 0 60 120" aria-hidden="true"><use href="#ramita"/></svg>
+        <svg class="deco deco--bri1" viewBox="0 0 24 24" aria-hidden="true"><use href="#destello"/></svg>
+        <svg class="deco deco--bri2" viewBox="0 0 24 24" aria-hidden="true"><use href="#destello"/></svg>
+        <svg class="deco deco--bri3" viewBox="0 0 24 24" aria-hidden="true"><use href="#destello"/></svg>
+
+        <div class="inicio__centro">
+          <h1 class="inicio__titulo ap">Para mi niña bonita,<br><span>mi Sophi ❤️</span></h1>
+          <p class="inicio__bienvenida ap">Tres meses de tener la dicha de llamarte mi amor, tres meses de conocer un poquito más de ti y de descubrir lo bonito que es coincidir contigo ❤️🫶🏻</p>
+          <p class="inicio__sub ap">Preparé este pequeño rinconcito para ti, porque hay sentimientos que merecen tener un lugar especial. Bienvenida a nuestro pequeño mundo mi niña. Te amo muchísimo 💘</p>
+
+          <!-- Contador de tiempo juntos (la fecha se cambia en script.js → FECHA_INICIO) -->
+          <div class="contador ap" id="contador" aria-label="Tiempo juntos">
+            <div><strong id="cDias">0</strong><span>días</span></div>
+            <div><strong id="cHoras">0</strong><span>horas</span></div>
+            <div><strong id="cMin">0</strong><span>min</span></div>
+          </div>
+
+          <button class="boton ap" id="btnAbrir" type="button">Abrir mi regalito</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 2. NUESTRA HISTORIA ============
+         Tarjetas que se deslizan hacia los lados. Duplica o borra <article class="momento"> a tu gusto. -->
+    <section class="vista" id="v-historia" data-titulo="Nuestra historia" hidden>
+      <header class="cab ap">
+        <p class="etiqueta">capítulo uno</p>
+        <h2 class="titulo titulo--largo">Y pensar que todo comenzó con unas miradas de hace mucho tiempo…..</h2>
+        <p class="intro intro--pista">Desliza para seguir leyendo ➜</p>
+      </header>
+
+      <div class="carrusel ap" id="carrusel" tabindex="0" aria-label="Nuestra historia">
+        <!-- ✏️ TARJETA 1 -->
+        <article class="momento momento--a">
+          <svg class="momento__flor" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>
+          <h3 class="momento__etq">Nuestro comienzo</h3>
+          <p>Quién diría que aquella niña que conocí desde segundo de secundaria terminaría convirtiéndose en una de las personas más importantes de mi vida. Durante mucho tiempo solamente eras alguien a quien veía de lejos, sin imaginar todo lo bonito que algún día llegaríamos a compartir.</p>
+          <p>Y ahora míranos, mi Sophi. El 18 de septiembre comenzó oficialmente esta historia tan nuestra. Una historia que todavía tiene muchísimo por escribir y que me hace sentir afortunado de tenerte en mi vida.</p>
+        </article>
+        <!-- ✏️ TARJETA 2 -->
+        <article class="momento momento--b">
+          <svg class="momento__flor" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>
+          <h3 class="momento__etq">Cómo llegamos hasta aquí</h3>
+          <p>Estos tres meses me han permitido conocer muchas partes de ti. Tus ocurrencias, tus ojitos, tus sonrisas, tus sentimientos y hasta esas pequeñas cositas que quizá tú no notas, pero que yo adoro.</p>
+          <p>También hemos tenido momentos complicados, días en los que hemos tenido que aprender a escucharnos, comprendernos y cuidar lo que estamos construyendo.</p>
+          <p>Y si algo quiero es que nunca dejemos de aprender a querernos bonito.</p>
+        </article>
+        <!-- ✏️ TARJETA 3 -->
+        <article class="momento momento--c">
+          <svg class="momento__flor" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>
+          <h3 class="momento__etq">Lo que significa nuestra relación para mí</h3>
+          <p>Para mí no eres solamente mi novia Sophi. Eres esa personita con la que quiero compartir mis días, mis pensamientos, mis sueños y todas esas pequeñas cosas que hacen bonita la vida.</p>
+          <p>Me ilusiona pensar en todo lo que todavía nos falta vivir. No necesito que nuestra historia sea perfecta, solamente quiero que sigamos construyéndola con amor, paciencia, comprensión y muchas ganas de elegirnos 🫶🏻💕.</p>
+        </article>
+      </div>
+
+      <div class="carrusel__ctrl ap">
+        <button type="button" class="carrusel__flecha" id="btnPrev" aria-label="Tarjeta anterior">‹</button>
+        <div class="carrusel__puntos" id="puntos" aria-hidden="true"></div>
+        <button type="button" class="carrusel__flecha" id="btnNext" aria-label="Tarjeta siguiente">›</button>
+      </div>
+    </section>
+
+    <!-- ============ 3. NUESTROS RECUERDOS ============
+         Fotos en la carpeta "img": foto1.jpg ... foto8.jpg
+         ✏️ El texto de cada foto va en su <figcaption>. Si no quieres texto, borra el <figcaption>.
+         Si una foto no existe, se muestra un marco decorativo. -->
+    <section class="vista" id="v-recuerdos" data-titulo="Recuerdos" hidden>
+      <header class="cab ap">
+        <p class="etiqueta">capítulo dos</p>
+        <h2 class="titulo">Nuestros recuerdos</h2>
+        <p class="intro intro--texto">Poquitas fotografías pero cada una tiene un pedacito de nosotros. Y aunque todavía nos faltan muchísimos momentos por capturar, me encanta saber que tenemos toda una historia por llenar de recuerdos.</p>
+      </header>
+
+      <p class="pista ap">Toca una foto para verla más grande</p>
+
+      <div class="galeria">
+        <figure class="foto ap">
+          <img src="img/foto1.jpg" width="960" height="1280" alt="Foto de nosotros, de la mano" decoding="async">
+          <figcaption>Un pedacito de nosotros que quiero guardar siempre 💕🐣</figcaption>
+        </figure>
+        <figure class="foto ap">
+          <img src="img/foto2.jpg" width="950" height="1280" alt="Foto de Sophi y Emi juntos" decoding="async">
+          <figcaption>De esos momentos que quisiera poder repetir una y otra vez ❤️.</figcaption>
+        </figure>
+        <figure class="foto ap">
+          <img src="img/foto3.jpg" width="878" height="1280" alt="Foto de nosotros muy juntitos" decoding="async">
+          <figcaption>Qué bonito es tener recuerdos contigo mi niña ❤️‍🩹.</figcaption>
+        </figure>
+        <figure class="foto ap">
+          <img src="img/foto4.jpg" width="960" height="1280" alt="Foto de nosotros sentados juntos" decoding="async">
+          <figcaption>Una fotito más para nuestra pequeña colección de momentos juntos ❤️.</figcaption>
+        </figure>
+        <figure class="foto ap">
+          <img src="img/foto5.jpg" width="960" height="1280" alt="Foto de nosotros abrazados" decoding="async">
+          <figcaption>Espero que algún día tengamos tantas fotografías que no sepamos cuál elegir 💘.</figcaption>
+        </figure>
+        <figure class="foto ap">
+          <img src="img/foto6.jpg" width="720" height="1280" alt="Foto de nosotros de la mano" decoding="async">
+          <figcaption>Y que esta galería nunca deje de crecer. Todavía nos faltan muchísimas historias por vivir 🐥💕.</figcaption>
+        </figure>
+        <figure class="foto ap">
+          <img src="img/foto7.jpg" width="720" height="1280" alt="Foto de Sophi leyendo una carta" decoding="async">
+          <figcaption>Cuando la veo leer sus cartas y ver su felicidad, yo soy 3 mil millones más feliz ❤️</figcaption>
+        </figure>
+        <figure class="foto ap">
+          <img src="img/foto8.jpg" width="1170" height="1170" alt="Foto de nosotros caminando de la mano" decoding="async">
+          <figcaption>Amo tomar esas dulces manos que tiene, nunca quiero soltarlas 💕🐥</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ 4. COSITAS QUE AMO DE TI ============
+         Toca una tarjeta para abrirla. ✏️ Edita el título (en el botón) y el texto (en el <p>). -->
+    <section class="vista" id="v-razones" data-titulo="Cositas que amo" hidden>
+      <header class="cab ap">
+        <p class="etiqueta">capítulo tres</p>
+        <h2 class="titulo">Las cositas que amo de ti</h2>
+        <p class="intro intro--texto">Hay tantas cositas de usted que me encantan que seis razones se quedan demasiado cortitas, pero quiero que tengas un pequeño recordatorio de lo especial que eres para mí amor ❤️</p>
+      </header>
+
+      <p class="razones__cuenta ap" id="cuentaRazones" aria-live="polite">0 de 6 descubiertas</p>
+
+      <div class="razones">
+        <article class="razon ap">
+          <button class="razon__cab" type="button" aria-expanded="false" aria-controls="r1">
+            <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>
+            <span>Tus ojitos</span><i class="razon__mas" aria-hidden="true">+</i>
+          </button>
+          <div class="razon__cuerpo" id="r1"><div><p>Esos ojitos suyos que podría quedarme mirando muchísimo tiempo. No sé cómo explicarle lo bonitos que me parecen, pero espero que nunca dudes de lo mucho que me encantan mi amor ❤️💕</p></div></div>
+        </article>
+
+        <article class="razon ap">
+          <button class="razon__cab" type="button" aria-expanded="false" aria-controls="r2">
+            <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>
+            <span>Tu sonrisa</span><i class="razon__mas" aria-hidden="true">+</i>
+          </button>
+          <div class="razon__cuerpo" id="r2"><div><p>Me encanta verte sonreír mi amor. Ojalá la vida siempre te regale motivos para hacerlo y que nunca olvides lo bonita que te ves cuando estás feliz 💘</p></div></div>
+        </article>
+
+        <article class="razon ap">
+          <button class="razon__cab" type="button" aria-expanded="false" aria-controls="r3">
+            <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>
+            <span>Tu manera de ser</span><i class="razon__mas" aria-hidden="true">+</i>
+          </button>
+          <div class="razon__cuerpo" id="r3"><div><p>Me encanta conocerla, descubrir tus bromas JJSKSKS, tus gustos, tus pequeñas manías y todas esas cositas que te hacen ser tú. No quisiera que dejaras de ser esa niña tan especial ❤️</p></div></div>
+        </article>
+
+        <article class="razon ap">
+          <button class="razon__cab" type="button" aria-expanded="false" aria-controls="r4">
+            <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>
+            <span>Tu corazón</span><i class="razon__mas" aria-hidden="true">+</i>
+          </button>
+          <div class="razon__cuerpo" id="r4"><div><p>Admiro muchísimo la manera en que sientes las cosas, lo mucho que le importan las personas y todo el cariño que eres capaz de dar. Nunca pienses que sentir tanto es algo malo 💕</p></div></div>
+        </article>
+
+        <article class="razon ap">
+          <button class="razon__cab" type="button" aria-expanded="false" aria-controls="r5">
+            <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>
+            <span>Tus sueños</span><i class="razon__mas" aria-hidden="true">+</i>
+          </button>
+          <div class="razon__cuerpo" id="r5"><div><p>Me encanta escucharla hablar de lo que quiere lograr, de nuestros y sus planes y de todas esas cosas que le ilusionan. Quiero verla cumplir cada uno de sus sueños y recordarte lo capaz que eres cuando llegues a dudar de usted misma ❤️</p></div></div>
+        </article>
+
+        <article class="razon ap">
+          <button class="razon__cab" type="button" aria-expanded="false" aria-controls="r6">
+            <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>
+            <span>Simplemente ser usted</span><i class="razon__mas" aria-hidden="true">+</i>
+          </button>
+          <div class="razon__cuerpo" id="r6"><div><p>Porque no necesito encontrar una razón extraordinaria para quererla y amarla. Me encanta que seas Sophi, con tus días bonitos, tus días difíciles, tus risas, tus bromitas y todo lo que forma parte de usted misma ❤️🫶🏻</p></div></div>
+        </article>
+      </div>
+
+      <!-- Mensaje para cerrar esta sección -->
+      <div class="razones__cierre ap">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>
+        <p>Y si me preguntaran cuántas cosas amo de mi Sophi, probablemente terminaría hablando durante horas y todavía me faltarían muchísimas por mencionar. Así que mejor te lo resumo: me encantas, mi niña, Muchísimo ❤️🫶🏻</p>
+      </div>
+    </section>
+
+    <!-- ============ 5. UNA CARTITA PARA SOPHI ============
+         Toca el sobre para abrirlo. ✏️ Edita el texto dentro de .carta__texto -->
+    <section class="vista" id="v-carta" data-titulo="Una carta" hidden>
+      <header class="cab ap">
+        <p class="etiqueta">capítulo cuatro</p>
+        <h2 class="titulo">Un pedacito de mi corazón para ti.</h2>
+      </header>
+
+      <div class="sobre ap" id="sobre">
+        <button class="sobre__boton" id="btnSobre" type="button" aria-expanded="false" aria-controls="cartaPapel">
+          <span class="sobre__solapa"></span>
+          <span class="sobre__sello"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#corazon"/></svg></span>
+          <span class="sobre__aviso">Toca para abrir</span>
+        </button>
+
+        <div class="carta" id="cartaPapel">
+          <div class="carta__env">
+            <div class="carta__papel">
+              <div class="carta__texto">
+                <p class="carta__saludo">Mi Sophi preciosa:</p>
+                <p>No sabe lo bonito que es poder escribirle estas palabritas y tener la oportunidad de celebrar otros mesecitos a su ladito. A veces me pongo a pensar en lo mucho que ha cambiado mi vida desde que comenzamos a compartir nuestros días y simplemente me da muchísima felicidad saber que es usted con quien estoy viviendo todo esto.</p>
+                <p>Quiero que sepa que me encanta cada parte de usted, incluso esas que a veces usted misma no logra ver con tanto cariño. Me encantaría que pudiera mirarse aunque fuera un poquito con mis ojitos, para que entendiera lo maravillosa que es y todo lo bonito que hay en usted.</p>
+                <p>Admiro a la niña que es, lo mucho que se esfuerzas, tus ganas de salir adelante y esa manera tan tuya de hacer las cosas. Quiero que nunca sienta que tiene que ser perfecta para merecer amor, comprensión y cariño. No tiene que demostrarme nada para que yo reconozca lo especial que es.</p>
+                <p>También quiero que sepa que deseo seguir aprendiendo de usted. Aprender a escucharla mejor, comprenderla, acompañarla y demostrarle con acciones lo importante que eres para mí. Porque no quiero que mis palabras se queden solamente en mensajitos bonitos, quiero que también pueda sentir todo ese amor en la manera en que te trato.</p>
+                <p>Me ilusiona pensar en todas las fotografías que todavía nos faltan, en los lugares que conoceremos, las risas que compartiremos y todas esas pequeñas aventuras que todavía no sabemos que nos esperan.</p>
+                <p>Gracias por permitirme formar parte de su vida, por compartir conmigo sus pensamientos, sus días y hasta esas pequeñas cositas que quizá para usted parecen insignificantes, pero que para mí significan muchísimo.</p>
+                <p>Felices tres meses mi amor. Ojalá este sea solamente uno de los muchísimos aniversarios que podamos celebrar juntos.</p>
+                <p>La amo con todo mi corazoncito mi Sophi. Nunca olvide lo especial que es para mí.</p>
+                <p class="carta__firma">Con muchísimo amor,<br><span>su Emi 💘</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. NUESTRA ÚLTIMA SORPRESA ============
+         ✏️ Edita el mensaje dentro de .regalo__tarjeta -->
+    <section class="vista vista--sorpresa" id="v-sorpresa" data-titulo="Sorpresa final" hidden>
+      <header class="cab ap">
+        <p class="etiqueta">una última cosita</p>
+        <h2 class="titulo">Nuestra última sorpresa</h2>
+        <p class="intro intro--texto">Antes de irte mi niña, todavía tengo una cosita más para ti. No es algo enorme, pero está hecho con muchísimo cariño. ¿Lo abrimos?❤️</p>
+      </header>
+
+      <button class="regalo ap" id="btnRegalo" type="button" aria-expanded="false" aria-controls="mensajeFinal">
+        <span class="regalo__tapa"></span>
+        <span class="regalo__caja"></span>
+        <svg class="regalo__lazo" viewBox="0 0 100 100" aria-hidden="true"><use href="#flor"/></svg>
+        <span class="regalo__aviso">Tócalo</span>
+      </button>
+
+      <div class="regalo__mensaje" id="mensajeFinal" aria-live="polite">
+        <div class="regalo__env">
+          <div class="regalo__tarjeta">
+            <p>Si pudiera regresar al momento en que nuestras vidas comenzaron a acercarse, volvería a elegir conocerte.</p>
+            <p>Volvería a elegir cada conversación, cada sonrisa, cada momento bonito y cada oportunidad de seguir descubriendo lo maravillosa que eres.</p>
+            <p>Porque entre tantas personas, tuve la fortuna de coincidir contigo mi Sophi, y eso es algo que quiero seguir agradeciendo.</p>
+            <p>Te amo muchísimo mi niña bonita. Gracias por estos tres meses ❤️</p>
+
+            <div class="final">
+              <p class="final__fechas">18 de septiembre de 2026 — 18 de diciembre de 2026 💕</p>
+              <p>Tres meses contigo, y todavía tengo muchísimas formas nuevas de demostrarte cuánto te amo 💕</p>
+              <p class="final__firma">Siempre con muchísimo cariño,<br><span>Tu Emi ❤️🐥</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Navegación inferior (aparece después de abrir el regalo) -->
+  <nav class="nav" id="nav" aria-label="Secciones">
+    <a href="#inicio" data-nav="inicio">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10h-6v-6H9v6H3z"/></svg><span>Inicio</span>
+    </a>
+    <a href="#historia" data-nav="historia">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M5 17a3 3 0 0 1 3-3h11"/></svg><span>Historia</span>
+    </a>
+    <a href="#recuerdos" data-nav="recuerdos">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3l1.5-2h7L17 7h3v12H4z"/><circle cx="12" cy="13" r="3.5"/></svg><span>Recuerdos</span>
+    </a>
+    <a href="#razones" data-nav="razones">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7-4.4-9.3-8.6C1.1 8.5 2.7 5 6.2 5c2.1 0 3.6 1.3 5.8 3.6C14.2 6.3 15.7 5 17.8 5c3.5 0 5.1 3.5 3.5 6.4C19 15.6 12 20 12 20z"/></svg><span>Cositas</span>
+    </a>
+    <a href="#carta" data-nav="carta">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z"/><path d="M3 7l9 7 9-7"/></svg><span>Carta</span>
+    </a>
+    <a href="#sorpresa" data-nav="sorpresa">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10h16v10H4z"/><path d="M3 7h18v3H3z"/><path d="M12 7v13"/><path d="M12 7C10 7 8 6.3 8 4.8S10 3 12 7c2-4 4-3.5 4-2.2S14 7 12 7z"/></svg><span>Sorpresa</span>
+    </a>
+  </nav>
+
+  <!-- Visor para ver una foto en grande -->
+  <div class="visor" id="visor" hidden role="dialog" aria-modal="true" aria-label="Foto en grande">
+    <button class="visor__cerrar" id="visorCerrar" type="button" aria-label="Cerrar foto">✕</button>
+    <img id="visorImg" alt="">
+    <p class="visor__txt" id="visorTxt"></p>
+  </div>
+
+  <!-- Cortina de transición al abrir el regalo -->
+  <div class="cortina" id="cortina" aria-hidden="true">
+    <svg class="cortina__corazon" viewBox="0 0 24 24"><use href="#corazon"/></svg>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="rediseno.js"></script>
+</body>
+</html>

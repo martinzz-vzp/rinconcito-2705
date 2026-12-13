@@ -1,0 +1,65 @@
+/* Capa de rediseño: va después de styles.css. Para volver al diseño anterior,
+   quita del index.html las líneas de favicon.svg, rediseno.css y rediseno.js. */
+:root{--noche:#24123f;--rosa:#f3c9e4;--sombra:0 2px 4px rgba(67,37,111,.06),0 16px 36px rgba(95,60,160,.14)}
+body{transition:background-color .7s}
+.titulo{font-weight:600;line-height:1.12;text-wrap:balance;color:var(--morado-prof)}
+.intro,.momento p,.razon__cuerpo p{text-wrap:pretty}
+.etiqueta{text-transform:none;letter-spacing:.02em;font-family:var(--fuente-elegante);font-style:italic;font-size:1.05rem}
+
+/* Portada: un arco de luz, como la tapa de un regalo */
+.inicio{position:relative;isolation:isolate}
+.inicio__centro{position:relative;padding:58px 20px 30px;border-radius:999px 999px 30px 30px;
+  background:linear-gradient(180deg,rgba(255,250,242,.94),rgba(255,250,242,.5));
+  border:1px solid #fff;box-shadow:var(--sombra),inset 0 0 0 7px rgba(220,203,245,.35)}
+.inicio__titulo{font-size:clamp(2.5rem,11.5vw,4.3rem)}
+.boton{min-height:52px;background:linear-gradient(135deg,#9a6cda,#6c3fb5);color:#fff;position:relative;overflow:hidden}
+.boton::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(255,255,255,.35),transparent 65%);translate:-110% 0;transition:translate .7s}
+.boton:hover::after,.boton:focus-visible::after{translate:110% 0}
+
+/* Historia: páginas de un libro unidas por un hilo */
+.momento{justify-content:flex-start;background:var(--crema);box-shadow:var(--sombra)}
+.momento__etq{text-transform:none;letter-spacing:0;font-family:var(--fuente-elegante);font-size:1.5rem;line-height:1.2}
+.momento__etq::after{content:"";display:block;width:56px;height:2px;margin:12px auto 0;background:linear-gradient(90deg,var(--rosa),var(--violeta),var(--rosa))}
+
+/* Galería editorial, sin recortar ninguna foto */
+.galeria{max-width:760px;margin-inline:auto}
+.foto{border-radius:6px;background:var(--crema);transition:translate .35s,box-shadow .35s}
+.foto img{border-radius:3px;transition:filter .35s}
+.foto:first-child,.foto:last-child{column-span:all;max-width:420px;margin-inline:auto}
+@media (hover:hover){.foto:hover{translate:0 -5px;box-shadow:var(--sombra-fuerte)}.foto:hover img{filter:brightness(1.26) saturate(1.1)}}
+.visor{background:rgba(30,15,55,.94);touch-action:pan-y}
+.visor img{max-height:66dvh}
+.visor__nav{display:flex;align-items:center;gap:22px;color:#fff}
+.visor__nav button{width:50px;height:50px;border-radius:50%;border:1px solid rgba(255,255,255,.4);background:rgba(255,255,255,.12);color:#fff;font-size:1.7rem;cursor:pointer}
+
+/* Cositas: seis tarjetas, tonos que alternan */
+.razon{background:linear-gradient(145deg,#fffaf2,#f1e9fd);border:1px solid #fff;box-shadow:var(--sombra)}
+.razon:nth-child(3n+2){background:linear-gradient(145deg,#fffaf2,#fbe9f4);border-radius:30px 10px}
+.razon:nth-child(3n){background:linear-gradient(145deg,#f4eefe,#e7dbfa);border-radius:10px 30px}
+.razon.abierta{box-shadow:var(--sombra-fuerte)}
+
+/* Carta: papel rayado muy tenue y lectura que se revela */
+.carta__papel{background:var(--crema);border:1px solid var(--lila);box-shadow:var(--sombra-fuerte)}
+.carta__texto p{line-height:1.75;max-width:62ch;margin-inline:auto}
+.sobre.abierto .carta__texto p,.regalo__mensaje.visible p{animation:revela .9s both;animation-delay:calc(var(--p)*.22s)}
+@keyframes revela{from{opacity:0;translate:0 10px;filter:blur(3px)}}
+
+/* Sorpresa: de noche, con luz lavanda */
+body[data-vista="sorpresa"]{background:var(--noche)}
+body[data-vista="sorpresa"] .fondo{opacity:.18}
+body[data-vista="sorpresa"] .barra{background:rgba(36,18,63,.92)}
+body[data-vista="sorpresa"] .barra :is(.barra__titulo,.barra__flor){color:#f1e9fd}
+.vista--sorpresa{background:radial-gradient(circle 190px at 50% 300px,rgba(185,155,230,.4),transparent)}
+.vista--sorpresa .cab :is(h2,p){color:#f6efff}
+.vista--sorpresa .regalo__aviso{color:#f6efff}
+.regalo__tarjeta{background:var(--crema);box-shadow:0 0 60px rgba(185,155,230,.45)}
+
+/* Seguir, navegación y aparición al desplazarse */
+.seguir{display:flex;align-items:center;justify-content:center;gap:10px;width:max-content;min-height:48px;margin:26px auto 12px;padding:0 24px;border-radius:99px;border:1px solid var(--violeta);background:var(--crema);color:var(--morado-prof);text-decoration:none;font-weight:600}
+.seguir svg{width:18px;height:18px}
+.nav a{min-height:48px;transition:translate .2s,background-color .3s}
+.nav a:active{translate:0 2px}
+.por-ver{opacity:0;translate:0 24px}
+.razon,.foto{transition:opacity .7s,translate .5s,box-shadow .35s}
+@media (min-width:900px){.inicio__centro{max-width:600px;margin-inline:auto}.momento{flex-basis:52%}}
+@media (prefers-reduced-motion:reduce){.sobre.abierto .carta__texto p,.regalo__mensaje.visible p{animation:none}}
